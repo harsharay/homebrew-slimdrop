@@ -1,6 +1,6 @@
 cask "slimdrop" do
-  version "1.0.0"
-  sha256 "6bfbdebdeb845774e3a052802994f3cc6529788731637fd1c1a37fa7b91ce4df"
+  version "2.0.0"
+  sha256 "e044a94f358e0410664712ff927a794ad12244d60d913d36277c45a7e2e1ff06"
 
   url "https://github.com/harsharay/slimdrop/releases/download/v#{version}/SlimDrop.zip"
   name "SlimDrop"
